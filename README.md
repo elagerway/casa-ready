@@ -1,5 +1,8 @@
 # CASA Ready
 
+> [!WARNING]
+> **CASA Ready is no longer maintained (December 2026).** Version 0.5.3 is the last release. The code stays available under the MIT license, so you can fork it, but there won't be fixes, updates or support. Check Google's current CASA requirements before relying on it.
+
 > The Claude Code plugin (and bundled CLI) that helps developers pass Google's CASA Tier 2 security assessment without paying a security consulting firm.
 
 **Status:** `triage-findings` skill + `casa-ready triage` CLI shipped (see [CHANGELOG](CHANGELOG.md) for the current version). Built in the open, exercised against real applications.
